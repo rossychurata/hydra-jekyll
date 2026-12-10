@@ -17,8 +17,8 @@ author:
   twitter: # twitter username without the @ symbol
 social:
   name: Servicios de Soporte
-  links:   
-      - https://github.com/Rossychurata/hydra-jekyll
+  links:
+    - https://github.com/Rossychurata/hydra-jekyll
 # -----
 # Build
 
@@ -33,66 +33,59 @@ paginate_path: "/blog/:num/"
 permalink: pretty
 
 defaults:
-- scope:
-      path: ""
-      type: "posts"
+  - scope: { path: "", type: "posts" }
     values:
       layout: "post"
       _options:
         content:
           width: 1500
           height: 2500
-- scope:
-      path: ""
-      type: "staff_members"
+  - scope: { path: "", type: "staff_members" }
     values:
       _options:
         image_path:
           width: 600
           height: 600
-- scope:
-      path: ""
+  - scope: { path: "" }
     values:
       layout: "page"
-- scope:
-      path: "index.html"
+  - scope: { path: "index.html" }
     values:
       layout: "default"
-- scope:
-      path: "contact.html"
+  - scope: { path: "contact.html" }
     values:
       full_width: true
 
 jekyll-archives:
   enabled:
-- categories
+    - categories
 
 plugins:
-- jekyll-archives
-- jekyll-sitemap
-- jekyll-seo-tag
-- jekyll-feed
-- jekyll-paginate
+  - jekyll-archives
+  - jekyll-sitemap
+  - jekyll-seo-tag
+  - jekyll-feed
+  - jekyll-paginate
 
 exclude:
-- Gemfile
-- Gemfile.lock
-- README.md
-- LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE
 
 # -----------
 # CloudCannon
 
 _select_data:
   social_icons:
-- Facebook
-- Instagram
-- LinkedIn
-- Pinterest
-- Tumblr
-- Twitter
-- YouTube
-- RSS
+    - Facebook
+    - Instagram
+    - LinkedIn
+    - Pinterest
+    - Tumblr
+    - Twitter
+    - YouTube
+    - RSS
 
 _comments:
   map: Update the map location and display settings.
