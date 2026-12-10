@@ -1,8 +1,8 @@
 # ----
 # Site
 
-title: Hydra Template
-url: "https://proud-alligator.cloudvent.net"
+title: Servicios de Soporte
+url: https://rossychurata.github.io/hydra-jekyll/
 baseurl:
 google_analytics_key:
 google_maps_javascript_api_key:
@@ -10,16 +10,15 @@ disqus_shortname:
 
 # Values for the jekyll-seo-tag gem (https://github.com/jekyll/jekyll-seo-tag)
 logo: /siteicon.png
-description: Product marketing template for Jekyll.
+description: Gestion de incidencias, soporte tecnico y mantenimiento preventivo y correctivo de sistemas.
 author:
   name:
   email:
   twitter: # twitter username without the @ symbol
 social:
-  name: Hydra Template
+  name: Servicios de Soporte
   links:
-    - https://github.com/CloudCannon/hydra-jekyll-template
-
+https://github.com/Rossychurata/hydra-jekyll
 # -----
 # Build
 
