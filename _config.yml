@@ -17,8 +17,8 @@ author:
   twitter: # twitter username without the @ symbol
 social:
   name: Servicios de Soporte
-  links:
-    - https://github.com/Rossychurata/hydra-jekyll
+  links:   
+      - https://github.com/Rossychurata/hydra-jekyll
 # -----
 # Build
 
